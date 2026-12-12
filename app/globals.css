@@ -46,3 +46,50 @@ html[data-theme="light"]{--bg:#f4f7f8;--panel:#ffffff;--panel2:#edf2f4;--text:#1
 @media(max-width:760px){.league-shortcuts{max-height:270px;overflow-y:auto;grid-template-columns:repeat(2,minmax(0,1fr));scrollbar-width:thin}}
 
 .league-search-input{width:100%;max-width:100%;margin:12px 0 14px;padding:12px 14px;border:1px solid #2b3944;border-radius:8px;background:#0d151d;color:var(--text);font:12px "DM Sans",sans-serif;outline:none}.league-search-input:focus{border-color:var(--green);box-shadow:0 0 0 2px #a7f36b22}.league-search-input::placeholder{color:var(--muted)}
+
+
+/* GoalVision AI — interface refinement inspired by the supplied app-building reference */
+:root{scroll-behavior:smooth}
+body{font-feature-settings:"ss01" on,"cv11" on}
+.topbar{position:sticky;top:0;z-index:80;backdrop-filter:blur(18px);background:rgba(7,13,18,.88);box-shadow:0 8px 28px rgba(0,0,0,.16)}
+.brand{letter-spacing:-.45px}
+.brand-mark{box-shadow:0 0 24px rgba(167,243,107,.18)}
+.header-cta,.primary-btn,.filter,.league-chip,.sport-select,.theme-toggle{transition:background .18s ease,border-color .18s ease,color .18s ease,transform .18s ease,box-shadow .18s ease}
+.header-cta:hover,.primary-btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(167,243,107,.13)}
+.hero{position:relative;isolation:isolate;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse at 78% 42%,rgba(111,185,75,.12),transparent 42%),radial-gradient(ellipse at 15% 5%,rgba(42,105,91,.12),transparent 38%)}
+.hero-copy{max-width:650px}
+.hero h1{letter-spacing:-.065em;line-height:.98}
+.hero h1 em{font-style:normal;color:var(--green)}
+.hero-copy>p{max-width:540px;line-height:1.8}
+.visual-card{border:1px solid rgba(167,243,107,.24);background:linear-gradient(145deg,rgba(20,33,40,.98),rgba(9,16,22,.98));box-shadow:0 30px 90px rgba(0,0,0,.42),inset 0 1px rgba(255,255,255,.04);backdrop-filter:blur(16px)}
+.visual-head{letter-spacing:1.3px}
+.live-tag{border:1px solid rgba(167,243,107,.25);border-radius:30px;padding:5px 9px}
+.chart-placeholder{border-radius:12px;background:linear-gradient(180deg,rgba(167,243,107,.06),transparent);overflow:hidden}
+.trust-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-heading h2,.how h2,.about h2{letter-spacing:-.045em}
+.match-card{border-radius:15px;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.match-card:hover{transform:translateY(-3px);border-color:rgba(167,243,107,.42);box-shadow:0 18px 42px rgba(0,0,0,.2)}
+.match-card .detail-link{font-size:11px}
+.search-wrap{border-radius:12px;box-shadow:0 10px 28px rgba(0,0,0,.12)}
+.search-wrap:focus-within{border-color:var(--green);box-shadow:0 0 0 3px rgba(167,243,107,.1)}
+.sport-select.active,.filter.active{box-shadow:0 5px 18px rgba(167,243,107,.12)}
+.league-chip{border-radius:10px}
+.detail-panel{border-radius:18px;box-shadow:0 30px 100px rgba(0,0,0,.55)}
+.smart-analysis{border-radius:14px}
+.smart-analysis input:focus,.league-search-input:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px rgba(167,243,107,.1)}
+.premium-coming-soon{border-radius:12px}
+.hub-link{transition:transform .18s ease,border-color .18s ease}
+footer{border-top:1px solid var(--line)}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+@media(max-width:760px){
+ .topbar{position:sticky;padding-top:env(safe-area-inset-top)}
+ .hero{padding-top:42px;padding-bottom:46px}
+ .hero-copy>p{font-size:14px}
+ .visual-card{max-width:100%}
+ .section{scroll-margin-top:76px}
+ .match-card:hover{transform:none}
+ .detail-backdrop{align-items:flex-end;padding:8px}
+ .detail-panel{width:100%;max-height:92dvh;border-radius:18px 18px 10px 10px;padding:22px 16px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
